@@ -1,0 +1,70 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Hardhat coverage reports
+/coverage
+
+.# dotenv environment variables file
+.env
+.env.*.local
+
+# Lockfiles
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.idea/
+*.iml
+
+# TypeScript
+/dist
+tsconfig.tsbuildinfo
+
+# TypeChain output
+/types
+
+# Build outputs
+/build
+/bundle
+
+# Misc
+/.test-results
+
+# Ignore temporary files
+*.tmp
+*.swp
+
+# Solidity compilation cache
+.cache
+
+# Generated files
+coverage.json
